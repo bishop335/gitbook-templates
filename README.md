@@ -1,4 +1,4 @@
-# Bishop's Book Templates
+ # Bishop's Book Templates
 
 This repository contains all of the templates available in [GitBook](https://www.gitbook.com).
 
